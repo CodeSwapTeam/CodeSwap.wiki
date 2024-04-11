@@ -10,9 +10,8 @@
 
 ## RF02: Explorar Conteúdo
 - **RF02.01:** A plataforma deve disponibilizar uma seção de cursos onde os usuários possam visualizar os cursos disponíveis.
-- **RF02.02:** A plataforma deve permitir que os usuários naveguem pelos cursos disponíveis.
-- **RF02.03:** Os usuários devem ter a capacidade de filtrar ou pesquisar cursos com base em categorias, níveis de habilidade, etc.
-- **RF02.04:** Os usuários devem poder selecionar um curso para visualizar detalhes e iniciar o aprendizado.
+- **RF02.02:** Os usuários devem ter a capacidade de filtrar ou pesquisar cursos com base em categorias, níveis de habilidade, etc.
+- **RF02.03:** Os usuários devem poder selecionar um curso para visualizar detalhes e iniciar o aprendizado.
 
 ## RF03: Assistir a Aulas Gravadas
 - **RF03.01:** A plataforma deve fornecer acesso às aulas gravadas dentro de cada curso.
