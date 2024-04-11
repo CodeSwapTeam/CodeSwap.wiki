@@ -43,3 +43,9 @@
 - **RF07.03:** Os usuários devem poder editar seu perfil, adicionando ou atualizando informações pessoais e foto.
 - **RF07.04:** As atualizações feitas no perfil pelos usuários devem ser salvas pelo sistema.
 
+## RF08: O sistema de monitoramento deve registrar as interações dos usuários na plataforma
+- **RF08.01:** A plataforma deve registrar no banco de dados as interações mais relevantes do usuário na plataforma.
+- **RF08.02:** A plataforma deve registrar o tipo de conteúdo que cada perfil de usuário mais acessa.
+
+## RF09: Sistema de Recomendação de Conteúdo Personalizado
+- **RF09.01** A plataforma deve recomendar vídeos e conteúdos personalizado para cada perfil de usuário.
