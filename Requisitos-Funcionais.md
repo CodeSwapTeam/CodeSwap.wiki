@@ -18,6 +18,7 @@
 - **RF03.02:** Os usuários devem poder selecionar uma aula específica para assistir.
 - **RF03.03:** A plataforma deve ser capaz de reproduzir vídeos de aulas para os usuários.
 - **RF03.04:** Após assistir a uma aula, os usuários devem responder a um questionário para validar o conhecimento adquirido.
+- **RF03.05:** Os usuários devem poder dar Like ou Deslike nos vídeos para melhor feedback do conteúdo.
 
 ## RF04: Interagir com a Comunidade
 - **RF04.01:** A plataforma deve oferecer uma seção de comunidade onde os usuários possam interagir.
