@@ -6,7 +6,7 @@
 - **RF01.01:** A plataforma deve permitir que novos usuários se cadastrem através de uma página de registro.
 - **RF01.02:** A plataforma deve solicitar informações pessoais aos usuários durante o processo de registro.
 - **RF01.03:** A plataforma deve validar as informações fornecidas pelo usuário antes de criar uma conta.
-- **RF01.04:** Após o registro bem-sucedido, a plataforma deve enviar uma confirmação de registro ao usuário.
+- **RF01.04:** A plataforma deve exibir a lista de módulos e aulas de cada curso somente se usuário registrado e logado.
 
 ## RF02: Explorar Conteúdo
 - **RF02.01:** A plataforma deve disponibilizar uma seção de cursos onde os usuários possam visualizar os cursos disponíveis.
